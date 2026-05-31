@@ -22,7 +22,7 @@ const { requestLogger } = require('./middleware/requestLogger');
 const rateLimiter = require('./middleware/rateLimiter');
 
 // Métricas SLI
-const metricsRouter = require('./services/metrics/metrics.routes');
+const { router: metricsRouter } = require('./services/metrics/metrics.routes');
 
 const app = express();
 
