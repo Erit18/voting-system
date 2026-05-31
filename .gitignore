@@ -1,0 +1,9 @@
+node_modules/
+.env
+keys/
+logs/
+coverage/
+*.pem
+*.log
+.DS_Store
+dist/
